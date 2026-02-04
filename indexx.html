@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Valentine</title>
+
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #ffe6f0;
+            font-family: Arial, sans-serif;
+        }
+        
+        .box {
+            background: pink;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        button {
+            padding: 10px 25px;
+            font-size: 18px;
+            margin: 15px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        
+        #yes {
+            background: #ff4d88;
+            color: white;
+        }
+        
+        #no {
+            background: white;
+            position: relative;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+        <h1>Will You Be My Valentine? 💕</h1>
+        <button id="yes">Yes</button>
+        <button id="no">No</button>
+    </div>
+
+    <script>
+        const noBtn = document.getElementById("no");
+
+        noBtn.addEventListener("mouseover", () => {
+            const x = Math.random() * 300 - 150;
+            const y = Math.random() * 300 - 150;
+
+            noBtn.style.transform = `translate(${x}px, ${y}px)`;
+        });
+
+        document.getElementById("yes").onclick = () => {
+            window.location.href = "love.html";
+        };
+    </script>
+
+</body>
+
+</html>
